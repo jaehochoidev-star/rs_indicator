@@ -18,296 +18,288 @@ input::placeholder{color:#a5b4bf;opacity:1}
 <header><div class="brand">KRX <span>RS</span> MONITOR</div><p>KOREA EQUITY · RELATIVE STRENGTH</p></header>
 <nav class="quick-nav" aria-label="종목 목록 바로가기"><div class="quick-nav-inner"><a href="#relative-strength">상대강도</a><a href="#daily-turnover">당일 거래대금</a><a href="#limit-up">상한가</a><a href="#volume10m">거래량</a></div></nav>
 <main><section class="hero"><div><div class="eyebrow">DAILY MARKET SCREEN</div><h1>시장을 앞서는 종목들.</h1><p class="lede">KOSPI + KOSDAQ 통합 상대강도 · 거래대금 조건을 통과한 TOP 40</p></div>
-<div class="date-box"><span class="pill">평일 20:00 KST 수집 시작</span><div>데이터 기준일</div><strong>2026-12-14</strong><div>갱신 2026-12-15 18:05 KST</div><div id="freshness" data-date="2026-12-14"></div></div></section>
-<section class="stats" aria-label="수집 요약"><div class="stat"><span>전체 종목</span><b>2,771</b><small>KOSPI + KOSDAQ</small></div><div class="stat"><span>계산 대상</span><b>2,738</b><small>61거래일 유효 수정종가</small></div><div class="stat"><span>조건 충족</span><b>40</b><small>거래대금 · RS 필터 통과</small></div><div class="stat"><span>표시 종목</span><b>40</b><small>최대 40개 · 처음 20개 표시</small></div></section>
+<div class="date-box"><span class="pill">평일 20:00 KST 수집 시작</span><div>데이터 기준일</div><strong>2026-12-15</strong><div>갱신 2026-12-16 13:54 KST</div><div id="freshness" data-date="2026-12-15"></div></div></section>
+<section class="stats" aria-label="수집 요약"><div class="stat"><span>전체 종목</span><b>2,771</b><small>KOSPI + KOSDAQ</small></div><div class="stat"><span>계산 대상</span><b>2,738</b><small>61거래일 유효 수정종가</small></div><div class="stat"><span>조건 충족</span><b>52</b><small>거래대금 · RS 필터 통과</small></div><div class="stat"><span>표시 종목</span><b>40</b><small>최대 40개 · 처음 20개 표시</small></div></section>
 <section id="relative-strength" class="panel jump-target" tabindex="-1"><div class="toolbar"><h2>상대강도 순위</h2><label><span class="hidden">시장</span><select id="market" aria-label="시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select></label><input id="search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="종목 검색"></div>
 <div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th>RS Score</th><th class="num">RS1</th><th class="num">RS5</th><th class="num">RS20</th><th class="num">RS60</th><th class="num">20일 평균 · 억원</th><th class="num">당일 · 억원</th></tr></thead><tbody id="ranked-rows"><tr data-market="KOSDAQ"><td class="rank">01</td>
-<td><span class="sector">전기·전자</span> <b>파이오링크</b><span class="ticker">170790</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>99.8</strong><span class="bar"><i style="width:99.8%"></i></span></td>
-<td class="num">99.6</td><td class="num">99.8</td><td class="num">99.9</td><td class="num">99.8</td><td class="num">69.9</td><td class="num">167.0</td></tr><tr data-market="KOSDAQ"><td class="rank">02</td>
-<td><span class="sector">IT 서비스</span> <b>안랩</b><span class="ticker">053800</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>99.7</strong><span class="bar"><i style="width:99.7%"></i></span></td>
-<td class="num">99.6</td><td class="num">99.4</td><td class="num">99.8</td><td class="num">100.0</td><td class="num">1,553.3</td><td class="num">3,062.4</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
-<td><span class="sector">IT 서비스</span> <b>한국전자인증</b><span class="ticker">041460</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>99.2</strong><span class="bar"><i style="width:99.2%"></i></span></td>
-<td class="num">99.8</td><td class="num">98.8</td><td class="num">99.4</td><td class="num">98.9</td><td class="num">315.6</td><td class="num">1,788.7</td></tr><tr data-market="KOSDAQ"><td class="rank">04</td>
-<td><span class="sector">IT 서비스</span> <b>카페24</b><span class="ticker">042000</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>98.6</strong><span class="bar"><i style="width:98.6%"></i></span></td>
-<td class="num">95.8</td><td class="num">99.6</td><td class="num">98.8</td><td class="num">98.1</td><td class="num">153.9</td><td class="num">164.6</td></tr><tr data-market="KOSDAQ"><td class="rank">05</td>
-<td><span class="sector">일반서비스</span> <b>지씨지놈</b><span class="ticker">340450</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>98.5</strong><span class="bar"><i style="width:98.5%"></i></span></td>
-<td class="num">99.1</td><td class="num">99.0</td><td class="num">97.5</td><td class="num">99.3</td><td class="num">87.1</td><td class="num">331.7</td></tr><tr data-market="KOSDAQ"><td class="rank">06</td>
-<td><span class="sector">IT 서비스</span> <b>샌즈랩</b><span class="ticker">411080</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>98.5</strong><span class="bar"><i style="width:98.5%"></i></span></td>
-<td class="num">99.8</td><td class="num">97.7</td><td class="num">99.2</td><td class="num">97.6</td><td class="num">152.5</td><td class="num">804.4</td></tr><tr data-market="KOSDAQ"><td class="rank">07</td>
-<td><span class="sector">IT 서비스</span> <b>라온시큐어</b><span class="ticker">042510</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>98.3</strong><span class="bar"><i style="width:98.3%"></i></span></td>
-<td class="num">99.1</td><td class="num">95.4</td><td class="num">99.5</td><td class="num">99.7</td><td class="num">414.5</td><td class="num">622.1</td></tr><tr data-market="KOSDAQ"><td class="rank">08</td>
-<td><span class="sector">IT 서비스</span> <b>에스투더블유</b><span class="ticker">488280</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>98.2</strong><span class="bar"><i style="width:98.2%"></i></span></td>
-<td class="num">95.6</td><td class="num">99.5</td><td class="num">99.7</td><td class="num">94.5</td><td class="num">171.3</td><td class="num">513.5</td></tr><tr data-market="KOSDAQ"><td class="rank">09</td>
-<td><span class="sector">통신</span> <b>한국정보통신</b><span class="ticker">025770</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>98.0</strong><span class="bar"><i style="width:98.0%"></i></span></td>
-<td class="num">97.4</td><td class="num">98.8</td><td class="num">97.8</td><td class="num">97.4</td><td class="num">261.8</td><td class="num">1,264.2</td></tr><tr data-market="KOSDAQ"><td class="rank">10</td>
-<td><span class="sector">제약</span> <b>지투지바이오</b><span class="ticker">456160</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.6</strong><span class="bar"><i style="width:97.6%"></i></span></td>
-<td class="num">98.7</td><td class="num">95.4</td><td class="num">98.5</td><td class="num">98.5</td><td class="num">153.1</td><td class="num">275.0</td></tr><tr data-market="KOSDAQ"><td class="rank">11</td>
-<td><span class="sector">IT 서비스</span> <b>파수AI</b><span class="ticker">150900</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.6</strong><span class="bar"><i style="width:97.6%"></i></span></td>
-<td class="num">99.7</td><td class="num">92.3</td><td class="num">99.9</td><td class="num">99.9</td><td class="num">223.0</td><td class="num">210.1</td></tr><tr data-market="KOSDAQ"><td class="rank">12</td>
-<td><span class="sector">금융</span> <b>아주IB투자</b><span class="ticker">027360</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.6</strong><span class="bar"><i style="width:97.6%"></i></span></td>
-<td class="num">99.4</td><td class="num">99.2</td><td class="num">98.5</td><td class="num">92.5</td><td class="num">167.9</td><td class="num">925.1</td></tr><tr data-market="KOSDAQ"><td class="rank">13</td>
-<td><span class="sector">일반서비스</span> <b>프로티나</b><span class="ticker">468530</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.6</strong><span class="bar"><i style="width:97.6%"></i></span></td>
-<td class="num">95.5</td><td class="num">98.6</td><td class="num">96.2</td><td class="num">99.8</td><td class="num">183.5</td><td class="num">373.9</td></tr><tr data-market="KOSDAQ"><td class="rank">14</td>
-<td><span class="sector">운송장비·부품</span> <b>네오오토</b><span class="ticker">212560</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.4</strong><span class="bar"><i style="width:97.4%"></i></span></td>
-<td class="num">87.3</td><td class="num">99.8</td><td class="num">98.4</td><td class="num">96.8</td><td class="num">61.5</td><td class="num">114.6</td></tr><tr data-market="KOSDAQ"><td class="rank">15</td>
-<td><span class="sector">일반서비스</span> <b>보로노이</b><span class="ticker">310210</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.2</strong><span class="bar"><i style="width:97.2%"></i></span></td>
-<td class="num">92.5</td><td class="num">97.0</td><td class="num">99.2</td><td class="num">96.0</td><td class="num">197.5</td><td class="num">417.8</td></tr><tr data-market="KOSDAQ"><td class="rank">16</td>
-<td><span class="sector">IT 서비스</span> <b>솔트룩스</b><span class="ticker">304100</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>97.1</strong><span class="bar"><i style="width:97.1%"></i></span></td>
-<td class="num">90.0</td><td class="num">99.7</td><td class="num">98.6</td><td class="num">93.6</td><td class="num">78.2</td><td class="num">315.4</td></tr><tr data-market="KOSDAQ"><td class="rank">17</td>
-<td><span class="sector">운송장비·부품</span> <b>쎄트렉아이</b><span class="ticker">099320</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>96.6</strong><span class="bar"><i style="width:96.6%"></i></span></td>
-<td class="num">95.7</td><td class="num">97.3</td><td class="num">97.1</td><td class="num">95.1</td><td class="num">71.0</td><td class="num">164.5</td></tr><tr data-market="KOSDAQ"><td class="rank">18</td>
-<td><span class="sector">운송장비·부품</span> <b>화신정공</b><span class="ticker">126640</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>96.4</strong><span class="bar"><i style="width:96.4%"></i></span></td>
-<td class="num">98.9</td><td class="num">99.9</td><td class="num">98.2</td><td class="num">86.4</td><td class="num">159.3</td><td class="num">1,636.5</td></tr><tr data-market="KOSPI"><td class="rank">19</td>
-<td><span class="sector">운송·창고</span> <b>제주항공</b><span class="ticker">089590</span></td>
-<td><span class="market">KOSPI</span></td>
-<td class="score"><strong>96.0</strong><span class="bar"><i style="width:96.0%"></i></span></td>
-<td class="num">96.9</td><td class="num">92.5</td><td class="num">96.7</td><td class="num">99.5</td><td class="num">162.9</td><td class="num">426.2</td></tr><tr data-market="KOSDAQ"><td class="rank">20</td>
-<td><span class="sector">금융</span> <b>SV인베스트먼트</b><span class="ticker">289080</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>96.0</strong><span class="bar"><i style="width:96.0%"></i></span></td>
-<td class="num">99.5</td><td class="num">99.5</td><td class="num">94.9</td><td class="num">91.1</td><td class="num">69.8</td><td class="num">793.5</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">21</td>
-<td><span class="sector">일반서비스</span> <b>지아이이노베이션</b><span class="ticker">358570</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>95.4</strong><span class="bar"><i style="width:95.4%"></i></span></td>
-<td class="num">95.9</td><td class="num">95.3</td><td class="num">97.7</td><td class="num">90.8</td><td class="num">97.0</td><td class="num">157.0</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">22</td>
-<td><span class="sector">운송장비·부품</span> <b>모베이스전자</b><span class="ticker">012860</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>95.1</strong><span class="bar"><i style="width:95.1%"></i></span></td>
-<td class="num">97.0</td><td class="num">96.3</td><td class="num">95.8</td><td class="num">90.8</td><td class="num">113.1</td><td class="num">404.6</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">23</td>
-<td><span class="sector">IT 서비스</span> <b>이글루</b><span class="ticker">067920</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>94.9</strong><span class="bar"><i style="width:94.9%"></i></span></td>
-<td class="num">52.8</td><td class="num">99.3</td><td class="num">99.7</td><td class="num">99.5</td><td class="num">172.8</td><td class="num">131.1</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">24</td>
-<td><span class="sector">IT 서비스</span> <b>스피어</b><span class="ticker">347700</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>94.5</strong><span class="bar"><i style="width:94.5%"></i></span></td>
-<td class="num">80.3</td><td class="num">93.9</td><td class="num">98.7</td><td class="num">94.2</td><td class="num">412.5</td><td class="num">133.5</td></tr><tr data-market="KOSPI" hidden><td class="rank">25</td>
-<td><span class="sector">금속</span> <b>삼아알미늄</b><span class="ticker">006110</span></td>
-<td><span class="market">KOSPI</span></td>
-<td class="score"><strong>93.2</strong><span class="bar"><i style="width:93.2%"></i></span></td>
-<td class="num">96.9</td><td class="num">97.7</td><td class="num">97.8</td><td class="num">75.4</td><td class="num">101.1</td><td class="num">174.1</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">26</td>
-<td><span class="sector">운송장비·부품</span> <b>삼현</b><span class="ticker">437730</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>93.1</strong><span class="bar"><i style="width:93.1%"></i></span></td>
-<td class="num">41.9</td><td class="num">99.3</td><td class="num">98.6</td><td class="num">98.2</td><td class="num">820.7</td><td class="num">928.3</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">27</td>
-<td><span class="sector">전기·전자</span> <b>RFHIC</b><span class="ticker">218410</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>92.8</strong><span class="bar"><i style="width:92.8%"></i></span></td>
-<td class="num">78.7</td><td class="num">91.8</td><td class="num">94.7</td><td class="num">97.4</td><td class="num">479.3</td><td class="num">549.0</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">28</td>
-<td><span class="sector">전기·전자</span> <b>대주전자재료</b><span class="ticker">078600</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>91.8</strong><span class="bar"><i style="width:91.8%"></i></span></td>
-<td class="num">91.1</td><td class="num">92.7</td><td class="num">90.2</td><td class="num">94.0</td><td class="num">256.4</td><td class="num">276.9</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">29</td>
-<td><span class="sector">금융</span> <b>NHNKCP</b><span class="ticker">060250</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>91.6</strong><span class="bar"><i style="width:91.6%"></i></span></td>
-<td class="num">65.6</td><td class="num">98.1</td><td class="num">96.1</td><td class="num">85.7</td><td class="num">79.7</td><td class="num">252.0</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">30</td>
-<td><span class="sector">운송장비·부품</span> <b>한국피아이엠</b><span class="ticker">448900</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>91.1</strong><span class="bar"><i style="width:91.1%"></i></span></td>
-<td class="num">18.1</td><td class="num">99.7</td><td class="num">99.5</td><td class="num">97.7</td><td class="num">196.2</td><td class="num">260.5</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">31</td>
-<td><span class="sector">전기·전자</span> <b>KH바텍</b><span class="ticker">060720</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>90.7</strong><span class="bar"><i style="width:90.7%"></i></span></td>
-<td class="num">28.6</td><td class="num">95.5</td><td class="num">98.7</td><td class="num">98.3</td><td class="num">411.7</td><td class="num">227.5</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">32</td>
 <td><span class="sector">일반서비스</span> <b>매드업</b><span class="ticker">0039P0</span></td>
 <td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>89.9</strong><span class="bar"><i style="width:89.9%"></i></span></td>
-<td class="num">7.9</td><td class="num">99.5</td><td class="num">99.3</td><td class="num">97.8</td><td class="num">290.0</td><td class="num">260.4</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">33</td>
-<td><span class="sector">기계·장비</span> <b>뉴로메카</b><span class="ticker">348340</span></td>
+<td class="score"><strong>99.5</strong><span class="bar"><i style="width:99.5%"></i></span></td>
+<td class="num">99.6</td><td class="num">99.8</td><td class="num">99.5</td><td class="num">99.1</td><td class="num">340.3</td><td class="num">1,668.7</td></tr><tr data-market="KOSDAQ"><td class="rank">02</td>
+<td><span class="sector">IT 서비스</span> <b>안랩</b><span class="ticker">053800</span></td>
 <td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>89.4</strong><span class="bar"><i style="width:89.4%"></i></span></td>
-<td class="num">50.4</td><td class="num">95.3</td><td class="num">96.1</td><td class="num">86.6</td><td class="num">86.3</td><td class="num">121.6</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">34</td>
-<td><span class="sector">IT 서비스</span> <b>클로봇</b><span class="ticker">466100</span></td>
+<td class="score"><strong>99.0</strong><span class="bar"><i style="width:99.0%"></i></span></td>
+<td class="num">91.9</td><td class="num">99.4</td><td class="num">99.9</td><td class="num">99.9</td><td class="num">1,646.9</td><td class="num">2,195.2</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
+<td><span class="sector">IT 서비스</span> <b>쿠콘</b><span class="ticker">294570</span></td>
 <td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>89.3</strong><span class="bar"><i style="width:89.3%"></i></span></td>
-<td class="num">49.0</td><td class="num">93.3</td><td class="num">97.9</td><td class="num">86.5</td><td class="num">169.7</td><td class="num">261.7</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">35</td>
-<td><span class="sector">운송장비·부품</span> <b>한라캐스트</b><span class="ticker">125490</span></td>
-<td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>88.6</strong><span class="bar"><i style="width:88.6%"></i></span></td>
-<td class="num">11.6</td><td class="num">98.0</td><td class="num">97.8</td><td class="num">94.5</td><td class="num">404.3</td><td class="num">426.1</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">36</td>
+<td class="score"><strong>98.8</strong><span class="bar"><i style="width:98.8%"></i></span></td>
+<td class="num">99.8</td><td class="num">99.7</td><td class="num">98.7</td><td class="num">97.2</td><td class="num">66.6</td><td class="num">859.2</td></tr><tr data-market="KOSDAQ"><td class="rank">04</td>
 <td><span class="sector">전기·전자</span> <b>하이젠알앤엠</b><span class="ticker">160190</span></td>
 <td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>87.6</strong><span class="bar"><i style="width:87.6%"></i></span></td>
-<td class="num">2.0</td><td class="num">99.2</td><td class="num">99.4</td><td class="num">89.4</td><td class="num">95.3</td><td class="num">191.2</td></tr><tr data-market="KOSPI" hidden><td class="rank">37</td>
-<td><span class="sector">IT 서비스</span> <b>현대오토에버</b><span class="ticker">307950</span></td>
-<td><span class="market">KOSPI</span></td>
-<td class="score"><strong>86.5</strong><span class="bar"><i style="width:86.5%"></i></span></td>
-<td class="num">13.1</td><td class="num">94.9</td><td class="num">96.9</td><td class="num">89.7</td><td class="num">475.8</td><td class="num">542.6</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">38</td>
-<td><span class="sector">제약</span> <b>에이비엘바이오</b><span class="ticker">298380</span></td>
+<td class="score"><strong>98.6</strong><span class="bar"><i style="width:98.6%"></i></span></td>
+<td class="num">98.2</td><td class="num">99.5</td><td class="num">99.7</td><td class="num">95.4</td><td class="num">110.4</td><td class="num">319.0</td></tr><tr data-market="KOSDAQ"><td class="rank">05</td>
+<td><span class="sector">운송장비·부품</span> <b>네오오토</b><span class="ticker">212560</span></td>
 <td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>86.1</strong><span class="bar"><i style="width:86.1%"></i></span></td>
-<td class="num">99.6</td><td class="num">96.3</td><td class="num">95.7</td><td class="num">44.8</td><td class="num">297.7</td><td class="num">853.3</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">39</td>
+<td class="score"><strong>98.5</strong><span class="bar"><i style="width:98.5%"></i></span></td>
+<td class="num">95.8</td><td class="num">99.9</td><td class="num">98.7</td><td class="num">97.4</td><td class="num">68.5</td><td class="num">144.1</td></tr><tr data-market="KOSDAQ"><td class="rank">06</td>
+<td><span class="sector">운송장비·부품</span> <b>삼현</b><span class="ticker">437730</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>98.5</strong><span class="bar"><i style="width:98.5%"></i></span></td>
+<td class="num">93.5</td><td class="num">99.5</td><td class="num">98.9</td><td class="num">98.7</td><td class="num">874.0</td><td class="num">1,266.3</td></tr><tr data-market="KOSDAQ"><td class="rank">07</td>
+<td><span class="sector">IT 서비스</span> <b>코나아이</b><span class="ticker">052400</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>98.4</strong><span class="bar"><i style="width:98.4%"></i></span></td>
+<td class="num">99.7</td><td class="num">98.2</td><td class="num">99.2</td><td class="num">96.7</td><td class="num">147.6</td><td class="num">1,257.1</td></tr><tr data-market="KOSPI"><td class="rank">08</td>
+<td><span class="sector">화학</span> <b>진양화학</b><span class="ticker">051630</span></td>
+<td><span class="market">KOSPI</span></td>
+<td class="score"><strong>98.3</strong><span class="bar"><i style="width:98.3%"></i></span></td>
+<td class="num">99.7</td><td class="num">99.6</td><td class="num">96.1</td><td class="num">100.0</td><td class="num">50.2</td><td class="num">112.2</td></tr><tr data-market="KOSDAQ"><td class="rank">09</td>
+<td><span class="sector">운송장비·부품</span> <b>한국피아이엠</b><span class="ticker">448900</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>98.2</strong><span class="bar"><i style="width:98.2%"></i></span></td>
+<td class="num">88.5</td><td class="num">99.6</td><td class="num">99.5</td><td class="num">98.2</td><td class="num">212.4</td><td class="num">351.2</td></tr><tr data-market="KOSPI"><td class="rank">10</td>
+<td><span class="sector">종이·목재</span> <b>깨끗한나라</b><span class="ticker">004540</span></td>
+<td><span class="market">KOSPI</span></td>
+<td class="score"><strong>98.1</strong><span class="bar"><i style="width:98.1%"></i></span></td>
+<td class="num">99.3</td><td class="num">99.2</td><td class="num">97.6</td><td class="num">96.9</td><td class="num">57.2</td><td class="num">185.1</td></tr><tr data-market="KOSDAQ"><td class="rank">11</td>
+<td><span class="sector">기계·장비</span> <b>레인보우로보틱스</b><span class="ticker">277810</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.6</strong><span class="bar"><i style="width:97.6%"></i></span></td>
+<td class="num">97.7</td><td class="num">96.9</td><td class="num">98.6</td><td class="num">96.8</td><td class="num">1,353.6</td><td class="num">1,635.8</td></tr><tr data-market="KOSDAQ"><td class="rank">12</td>
+<td><span class="sector">IT 서비스</span> <b>카페24</b><span class="ticker">042000</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.5</strong><span class="bar"><i style="width:97.5%"></i></span></td>
+<td class="num">92.1</td><td class="num">96.2</td><td class="num">99.4</td><td class="num">98.1</td><td class="num">159.7</td><td class="num">156.3</td></tr><tr data-market="KOSDAQ"><td class="rank">13</td>
+<td><span class="sector">일반서비스</span> <b>쓰리빌리언</b><span class="ticker">394800</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.4</strong><span class="bar"><i style="width:97.4%"></i></span></td>
+<td class="num">83.2</td><td class="num">98.7</td><td class="num">98.8</td><td class="num">99.7</td><td class="num">72.3</td><td class="num">111.8</td></tr><tr data-market="KOSDAQ"><td class="rank">14</td>
+<td><span class="sector">금융</span> <b>헥토파이낸셜</b><span class="ticker">234340</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.3</strong><span class="bar"><i style="width:97.3%"></i></span></td>
+<td class="num">98.9</td><td class="num">97.7</td><td class="num">97.2</td><td class="num">96.1</td><td class="num">77.1</td><td class="num">548.9</td></tr><tr data-market="KOSDAQ"><td class="rank">15</td>
+<td><span class="sector">금융</span> <b>NHNKCP</b><span class="ticker">060250</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.2</strong><span class="bar"><i style="width:97.2%"></i></span></td>
+<td class="num">97.8</td><td class="num">98.7</td><td class="num">97.1</td><td class="num">94.7</td><td class="num">119.6</td><td class="num">812.2</td></tr><tr data-market="KOSDAQ"><td class="rank">16</td>
+<td><span class="sector">금속</span> <b>에이치브이엠</b><span class="ticker">295310</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.1</strong><span class="bar"><i style="width:97.1%"></i></span></td>
+<td class="num">97.7</td><td class="num">94.7</td><td class="num">99.0</td><td class="num">96.3</td><td class="num">136.3</td><td class="num">200.2</td></tr><tr data-market="KOSDAQ"><td class="rank">17</td>
+<td><span class="sector">IT 서비스</span> <b>윈스테크넷</b><span class="ticker">136540</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>97.0</strong><span class="bar"><i style="width:97.0%"></i></span></td>
+<td class="num">96.1</td><td class="num">93.8</td><td class="num">98.6</td><td class="num">99.2</td><td class="num">154.4</td><td class="num">576.0</td></tr><tr data-market="KOSDAQ"><td class="rank">18</td>
+<td><span class="sector">운송장비·부품</span> <b>쎄트렉아이</b><span class="ticker">099320</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>96.9</strong><span class="bar"><i style="width:96.9%"></i></span></td>
+<td class="num">94.1</td><td class="num">97.7</td><td class="num">97.7</td><td class="num">95.3</td><td class="num">79.9</td><td class="num">200.7</td></tr><tr data-market="KOSDAQ"><td class="rank">19</td>
+<td><span class="sector">일반서비스</span> <b>알지노믹스</b><span class="ticker">476830</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>96.6</strong><span class="bar"><i style="width:96.6%"></i></span></td>
+<td class="num">99.2</td><td class="num">93.9</td><td class="num">98.9</td><td class="num">94.7</td><td class="num">152.3</td><td class="num">302.8</td></tr><tr data-market="KOSPI"><td class="rank">20</td>
+<td><span class="sector">의료·정밀기기</span> <b>케이씨텍</b><span class="ticker">281820</span></td>
+<td><span class="market">KOSPI</span></td>
+<td class="score"><strong>96.5</strong><span class="bar"><i style="width:96.5%"></i></span></td>
+<td class="num">99.4</td><td class="num">95.6</td><td class="num">95.7</td><td class="num">98.1</td><td class="num">268.9</td><td class="num">355.7</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">21</td>
+<td><span class="sector">IT 서비스</span> <b>스피어</b><span class="ticker">347700</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>96.5</strong><span class="bar"><i style="width:96.5%"></i></span></td>
+<td class="num">91.8</td><td class="num">96.5</td><td class="num">98.5</td><td class="num">94.8</td><td class="num">418.8</td><td class="num">224.2</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">22</td>
+<td><span class="sector">일반서비스</span> <b>프로티나</b><span class="ticker">468530</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>96.3</strong><span class="bar"><i style="width:96.3%"></i></span></td>
+<td class="num">83.6</td><td class="num">97.4</td><td class="num">96.9</td><td class="num">99.6</td><td class="num">186.9</td><td class="num">160.8</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">23</td>
+<td><span class="sector">IT 서비스</span> <b>노타</b><span class="ticker">486990</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>95.7</strong><span class="bar"><i style="width:95.7%"></i></span></td>
+<td class="num">97.5</td><td class="num">98.6</td><td class="num">96.9</td><td class="num">87.8</td><td class="num">70.9</td><td class="num">479.6</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">24</td>
 <td><span class="sector">전기·전자</span> <b>에스피지</b><span class="ticker">058610</span></td>
 <td><span class="market">KOSDAQ</span></td>
-<td class="score"><strong>83.3</strong><span class="bar"><i style="width:83.3%"></i></span></td>
-<td class="num">7.4</td><td class="num">93.5</td><td class="num">97.6</td><td class="num">77.2</td><td class="num">531.8</td><td class="num">465.2</td></tr><tr data-market="KOSPI" hidden><td class="rank">40</td>
-<td><span class="sector">제약</span> <b>현대약품</b><span class="ticker">004310</span></td>
+<td class="score"><strong>95.6</strong><span class="bar"><i style="width:95.6%"></i></span></td>
+<td class="num">96.6</td><td class="num">95.0</td><td class="num">98.1</td><td class="num">90.9</td><td class="num">587.0</td><td class="num">1,182.8</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">25</td>
+<td><span class="sector">금융</span> <b>아주IB투자</b><span class="ticker">027360</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>94.5</strong><span class="bar"><i style="width:94.5%"></i></span></td>
+<td class="num">75.2</td><td class="num">98.9</td><td class="num">98.1</td><td class="num">90.2</td><td class="num">196.5</td><td class="num">609.8</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">26</td>
+<td><span class="sector">일반서비스</span> <b>올릭스</b><span class="ticker">226950</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>94.0</strong><span class="bar"><i style="width:94.0%"></i></span></td>
+<td class="num">97.9</td><td class="num">96.6</td><td class="num">96.6</td><td class="num">83.0</td><td class="num">289.0</td><td class="num">370.1</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">27</td>
+<td><span class="sector">IT 서비스</span> <b>클로봇</b><span class="ticker">466100</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>93.9</strong><span class="bar"><i style="width:93.9%"></i></span></td>
+<td class="num">90.5</td><td class="num">91.9</td><td class="num">98.3</td><td class="num">89.8</td><td class="num">176.7</td><td class="num">165.2</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">28</td>
+<td><span class="sector">기계·장비</span> <b>뉴로메카</b><span class="ticker">348340</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>93.7</strong><span class="bar"><i style="width:93.7%"></i></span></td>
+<td class="num">87.6</td><td class="num">94.8</td><td class="num">97.0</td><td class="num">88.8</td><td class="num">90.3</td><td class="num">103.7</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">29</td>
+<td><span class="sector">화학</span> <b>나노신소재</b><span class="ticker">121600</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>93.5</strong><span class="bar"><i style="width:93.5%"></i></span></td>
+<td class="num">88.7</td><td class="num">96.0</td><td class="num">90.4</td><td class="num">98.2</td><td class="num">143.8</td><td class="num">177.9</td></tr><tr data-market="KOSPI" hidden><td class="rank">30</td>
+<td><span class="sector">전기·전자</span> <b>롯데에너지머티리얼즈</b><span class="ticker">020150</span></td>
 <td><span class="market">KOSPI</span></td>
-<td class="score"><strong>80.5</strong><span class="bar"><i style="width:80.5%"></i></span></td>
-<td class="num">68.7</td><td class="num">99.1</td><td class="num">95.3</td><td class="num">29.1</td><td class="num">199.1</td><td class="num">367.2</td></tr></tbody></table><p id="no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="table-controls"><span id="row-count">20 / 40개 표시</span><button type="button" id="show-more" class="show-more" aria-expanded="false" aria-controls="ranked-rows">40개 보기</button></div><div class="downloads"><a class="button" href="top40-2026-12-14.csv" download>TOP 40 CSV ↓</a><a href="ranked-2026-12-14.csv" download>전체 순위 CSV ↓</a></div></section>
-<section id="daily-turnover" class="panel jump-target" tabindex="-1" style="margin-top:28px" aria-label="당일 거래대금 상위 종목"><div class="toolbar"><h2>당일 거래대금 TOP 40</h2><select id="turnover-market" aria-label="거래대금 시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select><input id="turnover-search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="거래대금 종목 검색"></div>
-<p class="muted" style="padding:0 24px;font-size:13px">2026-12-14 기준 · KOSPI + KOSDAQ 전체 종목의 당일 거래대금 순위입니다. RS 조건을 적용하지 않으며 신규 상장 종목도 포함합니다. 금액 단위: 억원. 최근 5거래일은 왼쪽부터 과거 → 기준일 순서입니다. 전일 대비는 거래대금 증감률이며 주가 등락률이 아닙니다. 자료가 없거나 전일 거래대금이 0원이어서 증감률을 계산할 수 없으면 —로 표시합니다.</p>
-<div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th class="num">12/08</th><th class="num">12/09</th><th class="num">12/10</th><th class="num">12/11</th><th class="num">12/14 · 기준일</th><th class="num">전일 대비</th></tr></thead><tbody id="turnover-rows"><tr data-market="KOSPI"><td class="rank">01</td>
-<td><span class="sector">전기·전자</span> <b>SK하이닉스</b><span class="ticker">000660</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">39,811.4</td><td class="num">27,132.3</td><td class="num">42,208.9</td><td class="num">35,626.4</td><td class="num">30,924.2</td><td class="num" style="color:#91bdf0">-13.2%</td></tr><tr data-market="KOSPI"><td class="rank">02</td>
-<td><span class="sector">전기·전자</span> <b>삼성전자</b><span class="ticker">005930</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">22,955.6</td><td class="num">21,427.3</td><td class="num">47,133.1</td><td class="num">28,062.7</td><td class="num">27,167.2</td><td class="num" style="color:#91bdf0">-3.2%</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
-<td><span class="sector">IT 서비스</span> <b>엔키화이트햇</b><span class="ticker">0091L0</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">13,078.3</td><td class="num">3,987.9</td><td class="num" style="color:#91bdf0">-69.5%</td></tr><tr data-market="KOSPI"><td class="rank">04</td>
-<td><span class="sector">전기·전자</span> <b>삼성전자우</b><span class="ticker">005935</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">4,851.9</td><td class="num">3,238.1</td><td class="num">6,000.7</td><td class="num">7,025.3</td><td class="num">3,644.7</td><td class="num" style="color:#91bdf0">-48.1%</td></tr><tr data-market="KOSPI"><td class="rank">05</td>
-<td><span class="sector">기타금융</span> <b>SK스퀘어</b><span class="ticker">402340</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">3,713.6</td><td class="num">3,678.5</td><td class="num">4,818.4</td><td class="num">2,971.0</td><td class="num">3,097.8</td><td class="num" style="color:#f39b9b">+4.3%</td></tr><tr data-market="KOSDAQ"><td class="rank">06</td>
-<td><span class="sector">IT 서비스</span> <b>안랩</b><span class="ticker">053800</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">1,349.3</td><td class="num">815.9</td><td class="num">2,098.2</td><td class="num">1,216.6</td><td class="num">3,062.4</td><td class="num" style="color:#f39b9b">+151.7%</td></tr><tr data-market="KOSPI"><td class="rank">07</td>
-<td><span class="sector">전기·전자</span> <b>삼성SDI</b><span class="ticker">006400</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">2,260.4</td><td class="num">2,082.8</td><td class="num">4,490.9</td><td class="num">1,535.7</td><td class="num">2,617.7</td><td class="num" style="color:#f39b9b">+70.5%</td></tr><tr data-market="KOSPI"><td class="rank">08</td>
-<td><span class="sector">전기·전자</span> <b>삼성전기</b><span class="ticker">009150</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">6,805.7</td><td class="num">3,679.3</td><td class="num">7,201.5</td><td class="num">4,939.7</td><td class="num">2,581.0</td><td class="num" style="color:#91bdf0">-47.7%</td></tr><tr data-market="KOSPI"><td class="rank">09</td>
-<td><span class="sector">운송·창고</span> <b>대한항공</b><span class="ticker">003490</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">521.7</td><td class="num">334.6</td><td class="num">707.1</td><td class="num">817.3</td><td class="num">1,828.2</td><td class="num" style="color:#f39b9b">+123.7%</td></tr><tr data-market="KOSDAQ"><td class="rank">10</td>
-<td><span class="sector">IT 서비스</span> <b>한국전자인증</b><span class="ticker">041460</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">371.0</td><td class="num">1,370.7</td><td class="num">823.1</td><td class="num">470.2</td><td class="num">1,788.7</td><td class="num" style="color:#f39b9b">+280.4%</td></tr><tr data-market="KOSDAQ"><td class="rank">11</td>
-<td><span class="sector">IT 서비스</span> <b>지니언스</b><span class="ticker">263860</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">3,173.9</td><td class="num">3,131.7</td><td class="num">4,401.4</td><td class="num">893.0</td><td class="num">1,734.2</td><td class="num" style="color:#f39b9b">+94.2%</td></tr><tr data-market="KOSDAQ"><td class="rank">12</td>
-<td><span class="sector">운송장비·부품</span> <b>화신정공</b><span class="ticker">126640</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">23.6</td><td class="num">37.5</td><td class="num">237.6</td><td class="num">823.8</td><td class="num">1,636.5</td><td class="num" style="color:#f39b9b">+98.6%</td></tr><tr data-market="KOSDAQ"><td class="rank">13</td>
-<td><span class="sector">IT 서비스</span> <b>엑스게이트</b><span class="ticker">356680</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">1,326.6</td><td class="num">906.3</td><td class="num">901.1</td><td class="num">536.2</td><td class="num">1,453.7</td><td class="num" style="color:#f39b9b">+171.1%</td></tr><tr data-market="KOSPI"><td class="rank">14</td>
-<td><span class="sector">운송장비·부품</span> <b>현대모비스</b><span class="ticker">012330</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">848.6</td><td class="num">2,713.0</td><td class="num">2,280.9</td><td class="num">2,226.8</td><td class="num">1,401.5</td><td class="num" style="color:#91bdf0">-37.1%</td></tr><tr data-market="KOSPI"><td class="rank">15</td>
-<td><span class="sector">IT 서비스</span> <b>LG씨엔에스</b><span class="ticker">064400</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">2,384.8</td><td class="num">2,457.9</td><td class="num">2,797.3</td><td class="num">1,521.4</td><td class="num">1,343.7</td><td class="num" style="color:#91bdf0">-11.7%</td></tr><tr data-market="KOSPI"><td class="rank">16</td>
-<td><span class="sector">제약</span> <b>셀트리온</b><span class="ticker">068270</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">771.8</td><td class="num">722.0</td><td class="num">1,162.1</td><td class="num">894.3</td><td class="num">1,281.9</td><td class="num" style="color:#f39b9b">+43.3%</td></tr><tr data-market="KOSDAQ"><td class="rank">17</td>
-<td><span class="sector">통신</span> <b>한국정보통신</b><span class="ticker">025770</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">68.8</td><td class="num">788.1</td><td class="num">1,474.9</td><td class="num">997.8</td><td class="num">1,264.2</td><td class="num" style="color:#f39b9b">+26.7%</td></tr><tr data-market="KOSPI"><td class="rank">18</td>
-<td><span class="sector">IT 서비스</span> <b>삼성에스디에스</b><span class="ticker">018260</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">2,629.2</td><td class="num">1,743.7</td><td class="num">2,838.9</td><td class="num">1,766.5</td><td class="num">1,187.5</td><td class="num" style="color:#91bdf0">-32.8%</td></tr><tr data-market="KOSPI"><td class="rank">19</td>
-<td><span class="sector">기타금융</span> <b>신한지주</b><span class="ticker">055550</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">786.3</td><td class="num">1,072.4</td><td class="num">1,569.0</td><td class="num">1,326.6</td><td class="num">1,140.0</td><td class="num" style="color:#91bdf0">-14.1%</td></tr><tr data-market="KOSDAQ"><td class="rank">20</td>
-<td><span class="sector">전기·전자</span> <b>대한광통신</b><span class="ticker">010170</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">571.2</td><td class="num">396.7</td><td class="num">5,381.5</td><td class="num">1,459.6</td><td class="num">1,065.3</td><td class="num" style="color:#91bdf0">-27.0%</td></tr><tr data-market="KOSDAQ"><td class="rank">21</td>
-<td><span class="sector">기계·장비</span> <b>주성엔지니어링</b><span class="ticker">036930</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">1,714.8</td><td class="num">1,058.6</td><td class="num">1,984.1</td><td class="num">1,789.5</td><td class="num">1,059.3</td><td class="num" style="color:#91bdf0">-40.8%</td></tr><tr data-market="KOSPI"><td class="rank">22</td>
-<td><span class="sector">전기·전자</span> <b>LG에너지솔루션</b><span class="ticker">373220</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">1,308.3</td><td class="num">1,098.0</td><td class="num">1,119.1</td><td class="num">839.2</td><td class="num">1,012.2</td><td class="num" style="color:#f39b9b">+20.6%</td></tr><tr data-market="KOSPI"><td class="rank">23</td>
-<td><span class="sector">일반서비스</span> <b>삼성EA</b><span class="ticker">028050</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">1,154.0</td><td class="num">961.3</td><td class="num">1,193.5</td><td class="num">1,004.5</td><td class="num">1,006.0</td><td class="num" style="color:#f39b9b">+0.1%</td></tr><tr data-market="KOSDAQ"><td class="rank">24</td>
-<td><span class="sector">IT 서비스</span> <b>빅웨이브로보틱스</b><span class="ticker">0035S0</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">494.7</td><td class="num">2,326.0</td><td class="num">972.6</td><td class="num">2,318.7</td><td class="num">1,000.0</td><td class="num" style="color:#91bdf0">-56.9%</td></tr><tr data-market="KOSDAQ"><td class="rank">25</td>
-<td><span class="sector">기계·장비</span> <b>레인보우로보틱스</b><span class="ticker">277810</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">1,160.8</td><td class="num">882.1</td><td class="num">1,971.1</td><td class="num">1,191.0</td><td class="num">984.2</td><td class="num" style="color:#91bdf0">-17.4%</td></tr><tr data-market="KOSPI"><td class="rank">26</td>
-<td><span class="sector">기타금융</span> <b>KB금융</b><span class="ticker">105560</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">1,252.3</td><td class="num">1,041.1</td><td class="num">1,568.9</td><td class="num">1,457.8</td><td class="num">936.6</td><td class="num" style="color:#91bdf0">-35.8%</td></tr><tr data-market="KOSDAQ"><td class="rank">27</td>
+<td class="score"><strong>93.1</strong><span class="bar"><i style="width:93.1%"></i></span></td>
+<td class="num">94.4</td><td class="num">90.1</td><td class="num">94.3</td><td class="num">94.3</td><td class="num">120.4</td><td class="num">152.4</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">31</td>
 <td><span class="sector">금융</span> <b>미래에셋벤처투자</b><span class="ticker">100790</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">291.4</td><td class="num">158.3</td><td class="num">648.5</td><td class="num">297.2</td><td class="num">929.1</td><td class="num" style="color:#f39b9b">+212.6%</td></tr><tr data-market="KOSDAQ"><td class="rank">28</td>
-<td><span class="sector">운송장비·부품</span> <b>삼현</b><span class="ticker">437730</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">238.5</td><td class="num">1,106.7</td><td class="num">3,753.0</td><td class="num">1,371.2</td><td class="num">928.3</td><td class="num" style="color:#91bdf0">-32.3%</td></tr><tr data-market="KOSDAQ"><td class="rank">29</td>
-<td><span class="sector">금융</span> <b>아주IB투자</b><span class="ticker">027360</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">47.3</td><td class="num">107.1</td><td class="num">385.2</td><td class="num">208.9</td><td class="num">925.1</td><td class="num" style="color:#f39b9b">+342.8%</td></tr><tr data-market="KOSPI"><td class="rank">30</td>
-<td><span class="sector">전기·전자</span> <b>대덕전자</b><span class="ticker">353200</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">786.8</td><td class="num">700.3</td><td class="num">2,190.7</td><td class="num">1,224.8</td><td class="num">908.4</td><td class="num" style="color:#91bdf0">-25.8%</td></tr><tr data-market="KOSPI"><td class="rank">31</td>
-<td><span class="sector">전기·전자</span> <b>효성중공업</b><span class="ticker">298040</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">1,002.8</td><td class="num">996.9</td><td class="num">1,105.1</td><td class="num">1,138.1</td><td class="num">907.4</td><td class="num" style="color:#91bdf0">-20.3%</td></tr><tr data-market="KOSPI"><td class="rank">32</td>
-<td><span class="sector">기타금융</span> <b>하나금융지주</b><span class="ticker">086790</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">974.7</td><td class="num">882.4</td><td class="num">1,248.7</td><td class="num">1,242.1</td><td class="num">893.8</td><td class="num" style="color:#91bdf0">-28.0%</td></tr><tr data-market="KOSPI"><td class="rank">33</td>
-<td><span class="sector">IT 서비스</span> <b>NAVER</b><span class="ticker">035420</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">660.0</td><td class="num">661.2</td><td class="num">1,285.1</td><td class="num">1,156.9</td><td class="num">892.7</td><td class="num" style="color:#91bdf0">-22.8%</td></tr><tr data-market="KOSPI"><td class="rank">34</td>
-<td><span class="sector">제약</span> <b>삼성바이오로직스</b><span class="ticker">207940</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">841.2</td><td class="num">984.0</td><td class="num">1,382.4</td><td class="num">752.1</td><td class="num">890.9</td><td class="num" style="color:#f39b9b">+18.5%</td></tr><tr data-market="KOSDAQ"><td class="rank">35</td>
-<td><span class="sector">일반서비스</span> <b>알테오젠</b><span class="ticker">196170</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">639.6</td><td class="num">575.1</td><td class="num">1,310.0</td><td class="num">510.7</td><td class="num">857.9</td><td class="num" style="color:#f39b9b">+68.0%</td></tr><tr data-market="KOSDAQ"><td class="rank">36</td>
-<td><span class="sector">제약</span> <b>에이비엘바이오</b><span class="ticker">298380</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">526.1</td><td class="num">399.6</td><td class="num">365.3</td><td class="num">288.1</td><td class="num">853.3</td><td class="num" style="color:#f39b9b">+196.2%</td></tr><tr data-market="KOSPI"><td class="rank">37</td>
-<td><span class="sector">운송장비·부품</span> <b>현대차</b><span class="ticker">005380</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">830.2</td><td class="num">1,585.8</td><td class="num">1,460.4</td><td class="num">1,646.8</td><td class="num">815.8</td><td class="num" style="color:#91bdf0">-50.5%</td></tr><tr data-market="KOSDAQ"><td class="rank">38</td>
-<td><span class="sector">기계·장비</span> <b>로보티즈</b><span class="ticker">108490</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">508.6</td><td class="num">575.0</td><td class="num">1,029.9</td><td class="num">1,279.3</td><td class="num">808.8</td><td class="num" style="color:#91bdf0">-36.8%</td></tr><tr data-market="KOSDAQ"><td class="rank">39</td>
-<td><span class="sector">IT 서비스</span> <b>샌즈랩</b><span class="ticker">411080</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">273.6</td><td class="num">190.5</td><td class="num">200.5</td><td class="num">64.9</td><td class="num">804.4</td><td class="num" style="color:#f39b9b">+1139.4%</td></tr><tr data-market="KOSDAQ"><td class="rank">40</td>
-<td><span class="sector">금융</span> <b>SV인베스트먼트</b><span class="ticker">289080</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">8.9</td><td class="num">18.8</td><td class="num">220.0</td><td class="num">178.4</td><td class="num">793.5</td><td class="num" style="color:#f39b9b">+344.8%</td></tr></tbody></table><p id="turnover-no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="downloads"><a href="turnover40-2026-12-14.csv" download>거래대금 TOP 40 CSV ↓</a></div></section>
-<section id="limit-up" class="panel jump-target" tabindex="-1" style="margin-top:28px" aria-label="상한가 마감 종목">
-<div class="toolbar"><h2>상한가 마감 종목 <span class="muted">(10개)</span></h2><select id="limit-up-market" aria-label="상한가 마감 종목 시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select><input id="limit-up-search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="상한가 마감 종목 검색"></div>
-<p class="muted" style="padding:0 24px;font-size:13px">2026-12-14 기준 · 종가가 일반 가격제한폭(30%) 상한가에 도달한 종목 · 호가단위 반영 · 거래대금순. 장중 도달 후 하락한 종목과 신규상장 첫날은 제외합니다.</p>
-<div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th class="num">등락률</th><th class="num">거래량 · 주</th><th class="num">거래대금 · 억원</th></tr></thead><tbody id="limit-up-rows"><tr data-market="KOSDAQ"><td class="rank">01</td>
-<td><span class="sector">IT 서비스</span> <b>엔키화이트햇</b><span class="ticker">0091L0</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+30.00%</td><td class="num">6,216,277</td><td class="num">3,987.9</td></tr><tr data-market="KOSDAQ"><td class="rank">02</td>
-<td><span class="sector">IT 서비스</span> <b>한국전자인증</b><span class="ticker">041460</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.88%</td><td class="num">31,055,758</td><td class="num">1,788.7</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
-<td><span class="sector">IT 서비스</span> <b>샌즈랩</b><span class="ticker">411080</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.97%</td><td class="num">8,597,168</td><td class="num">804.4</td></tr><tr data-market="KOSDAQ"><td class="rank">04</td>
-<td><span class="sector">IT 서비스</span> <b>휴네시온</b><span class="ticker">290270</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+30.00%</td><td class="num">3,503,107</td><td class="num">178.3</td></tr><tr data-market="KOSDAQ"><td class="rank">05</td>
-<td><span class="sector">운송장비·부품</span> <b>오리엔트정공</b><span class="ticker">065500</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.81%</td><td class="num">1,329,702</td><td class="num">26.4</td></tr><tr data-market="KOSDAQ"><td class="rank">06</td>
-<td><span class="sector">IT 서비스</span> <b>E8</b><span class="ticker">418620</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.97%</td><td class="num">1,197,194</td><td class="num">20.8</td></tr><tr data-market="KOSDAQ"><td class="rank">07</td>
-<td><span class="sector">의료·정밀기기</span> <b>아이빔테크놀로지</b><span class="ticker">460470</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.79%</td><td class="num">499,882</td><td class="num">9.4</td></tr><tr data-market="KOSPI"><td class="rank">08</td>
-<td><span class="sector">일반서비스</span> <b>유수홀딩스</b><span class="ticker">000700</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">+30.00%</td><td class="num">111,856</td><td class="num">9.2</td></tr><tr data-market="KOSDAQ"><td class="rank">09</td>
-<td><span class="sector">전기·가스·수도</span> <b>에이전트AI</b><span class="ticker">060900</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.98%</td><td class="num">240,154</td><td class="num">6.5</td></tr><tr data-market="KOSDAQ"><td class="rank">10</td>
-<td><span class="sector">오락·문화</span> <b>아이오케이이엔엠</b><span class="ticker">078860</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.95%</td><td class="num">159,402</td><td class="num">6.1</td></tr></tbody></table><p id="limit-up-no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="downloads"><a href="limit-up-2026-12-14.csv" download>목록 CSV ↓</a></div></section><section id="volume10m" class="panel jump-target" tabindex="-1" style="margin-top:28px" aria-label="거래량 1,000만 주 이상">
-<div class="toolbar"><h2>거래량 1,000만 주 이상 <span class="muted">(8개)</span></h2><select id="volume10m-market" aria-label="거래량 1,000만 주 이상 시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select><input id="volume10m-search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="거래량 1,000만 주 이상 검색"></div>
-<p class="muted" style="padding:0 24px;font-size:13px">2026-12-14 기준 · 당일 거래량 10,000,000주 이상인 모든 종목 · 거래량순. RS 조건을 적용하지 않습니다.</p>
-<div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th class="num">등락률</th><th class="num">거래량 · 주</th><th class="num">거래대금 · 억원</th></tr></thead><tbody id="volume10m-rows"><tr data-market="KOSDAQ"><td class="rank">01</td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>93.0</strong><span class="bar"><i style="width:93.0%"></i></span></td>
+<td class="num">83.8</td><td class="num">93.3</td><td class="num">95.3</td><td class="num">92.6</td><td class="num">602.8</td><td class="num">272.0</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">32</td>
+<td><span class="sector">전기·전자</span> <b>대주전자재료</b><span class="ticker">078600</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>93.0</strong><span class="bar"><i style="width:93.0%"></i></span></td>
+<td class="num">91.5</td><td class="num">91.3</td><td class="num">93.7</td><td class="num">94.8</td><td class="num">258.7</td><td class="num">217.1</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">33</td>
+<td><span class="sector">금속</span> <b>알멕</b><span class="ticker">354320</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>92.7</strong><span class="bar"><i style="width:92.7%"></i></span></td>
+<td class="num">44.6</td><td class="num">97.4</td><td class="num">98.6</td><td class="num">97.9</td><td class="num">83.4</td><td class="num">269.6</td></tr><tr data-market="KOSPI" hidden><td class="rank">34</td>
+<td><span class="sector">IT 서비스</span> <b>현대오토에버</b><span class="ticker">307950</span></td>
+<td><span class="market">KOSPI</span></td>
+<td class="score"><strong>92.5</strong><span class="bar"><i style="width:92.5%"></i></span></td>
+<td class="num">82.7</td><td class="num">90.3</td><td class="num">97.3</td><td class="num">91.1</td><td class="num">483.9</td><td class="num">256.1</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">35</td>
 <td><span class="sector">운송장비·부품</span> <b>화신정공</b><span class="ticker">126640</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+17.19%</td><td class="num">39,619,601</td><td class="num">1,636.5</td></tr><tr data-market="KOSDAQ"><td class="rank">02</td>
-<td><span class="sector">IT 서비스</span> <b>한국전자인증</b><span class="ticker">041460</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+29.88%</td><td class="num">31,055,758</td><td class="num">1,788.7</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
-<td><span class="sector">금융</span> <b>SV인베스트먼트</b><span class="ticker">289080</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+21.37%</td><td class="num">25,735,407</td><td class="num">793.5</td></tr><tr data-market="KOSDAQ"><td class="rank">04</td>
-<td><span class="sector">금융</span> <b>우리투자제1호스팩</b><span class="ticker">0227D0</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">-7.40%</td><td class="num">24,692,543</td><td class="num">506.4</td></tr><tr data-market="KOSDAQ"><td class="rank">05</td>
-<td><span class="sector">금융</span> <b>아주IB투자</b><span class="ticker">027360</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+17.04%</td><td class="num">23,797,136</td><td class="num">925.1</td></tr><tr data-market="KOSPI"><td class="rank">06</td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>92.3</strong><span class="bar"><i style="width:92.3%"></i></span></td>
+<td class="num">54.3</td><td class="num">99.8</td><td class="num">98.5</td><td class="num">87.5</td><td class="num">166.8</td><td class="num">170.5</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">36</td>
+<td><span class="sector">제약</span> <b>지투지바이오</b><span class="ticker">456160</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>92.3</strong><span class="bar"><i style="width:92.3%"></i></span></td>
+<td class="num">53.0</td><td class="num">93.2</td><td class="num">98.4</td><td class="num">98.4</td><td class="num">158.0</td><td class="num">157.7</td></tr><tr data-market="KOSPI" hidden><td class="rank">37</td>
+<td><span class="sector">기타금융</span> <b>카카오페이</b><span class="ticker">377300</span></td>
+<td><span class="market">KOSPI</span></td>
+<td class="score"><strong>91.8</strong><span class="bar"><i style="width:91.8%"></i></span></td>
+<td class="num">98.6</td><td class="num">98.0</td><td class="num">91.6</td><td class="num">79.7</td><td class="num">97.5</td><td class="num">531.5</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">38</td>
+<td><span class="sector">일반서비스</span> <b>지씨지놈</b><span class="ticker">340450</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>91.5</strong><span class="bar"><i style="width:91.5%"></i></span></td>
+<td class="num">31.8</td><td class="num">98.5</td><td class="num">97.4</td><td class="num">99.1</td><td class="num">94.4</td><td class="num">162.6</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">39</td>
+<td><span class="sector">운송장비·부품</span> <b>한라캐스트</b><span class="ticker">125490</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>89.8</strong><span class="bar"><i style="width:89.8%"></i></span></td>
+<td class="num">22.7</td><td class="num">97.8</td><td class="num">97.7</td><td class="num">95.6</td><td class="num">420.1</td><td class="num">346.9</td></tr><tr data-market="KOSDAQ" hidden><td class="rank">40</td>
+<td><span class="sector">IT 서비스</span> <b>라온시큐어</b><span class="ticker">042510</span></td>
+<td><span class="market">KOSDAQ</span></td>
+<td class="score"><strong>89.3</strong><span class="bar"><i style="width:89.3%"></i></span></td>
+<td class="num">12.9</td><td class="num">94.3</td><td class="num">99.6</td><td class="num">99.6</td><td class="num">423.1</td><td class="num">267.5</td></tr></tbody></table><p id="no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="table-controls"><span id="row-count">20 / 40개 표시</span><button type="button" id="show-more" class="show-more" aria-expanded="false" aria-controls="ranked-rows">40개 보기</button></div><div class="downloads"><a class="button" href="top40-2026-12-15.csv" download>TOP 40 CSV ↓</a><a href="ranked-2026-12-15.csv" download>전체 순위 CSV ↓</a></div></section>
+<section id="daily-turnover" class="panel jump-target" tabindex="-1" style="margin-top:28px" aria-label="당일 거래대금 상위 종목"><div class="toolbar"><h2>당일 거래대금 TOP 40</h2><select id="turnover-market" aria-label="거래대금 시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select><input id="turnover-search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="거래대금 종목 검색"></div>
+<p class="muted" style="padding:0 24px;font-size:13px">2026-12-15 기준 · KOSPI + KOSDAQ 전체 종목의 당일 거래대금 순위입니다. RS 조건을 적용하지 않으며 신규 상장 종목도 포함합니다. 금액 단위: 억원. 최근 5거래일은 왼쪽부터 과거 → 기준일 순서입니다. 전일 대비는 거래대금 증감률이며 주가 등락률이 아닙니다. 자료가 없거나 전일 거래대금이 0원이어서 증감률을 계산할 수 없으면 —로 표시합니다.</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th class="num">12/09</th><th class="num">12/10</th><th class="num">12/11</th><th class="num">12/14</th><th class="num">12/15 · 기준일</th><th class="num">전일 대비</th></tr></thead><tbody id="turnover-rows"><tr data-market="KOSPI"><td class="rank">01</td>
+<td><span class="sector">전기·전자</span> <b>SK하이닉스</b><span class="ticker">000660</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">27,132.3</td><td class="num">42,208.9</td><td class="num">35,626.4</td><td class="num">30,924.2</td><td class="num">37,658.7</td><td class="num" style="color:#f39b9b">+21.8%</td></tr><tr data-market="KOSPI"><td class="rank">02</td>
 <td><span class="sector">전기·전자</span> <b>삼성전자</b><span class="ticker">005930</span></td>
-<td><span class="market">KOSPI</span></td><td class="num">-0.23%</td><td class="num">15,354,220</td><td class="num">27,167.2</td></tr><tr data-market="KOSDAQ"><td class="rank">07</td>
-<td><span class="sector">운송장비·부품</span> <b>모베이스전자</b><span class="ticker">012860</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+12.32%</td><td class="num">14,998,600</td><td class="num">404.6</td></tr><tr data-market="KOSDAQ"><td class="rank">08</td>
-<td><span class="sector">통신</span> <b>한국정보통신</b><span class="ticker">025770</span></td>
-<td><span class="market">KOSDAQ</span></td><td class="num">+10.85%</td><td class="num">10,294,792</td><td class="num">1,264.2</td></tr></tbody></table><p id="volume10m-no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="downloads"><a href="volume10m-2026-12-14.csv" download>목록 CSV ↓</a></div></section>
+<td><span class="market">KOSPI</span></td><td class="num">21,427.3</td><td class="num">47,133.1</td><td class="num">28,062.7</td><td class="num">27,167.2</td><td class="num">35,502.3</td><td class="num" style="color:#f39b9b">+30.7%</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
+<td><span class="sector">IT 서비스</span> <b>엔키화이트햇</b><span class="ticker">0091L0</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">—</td><td class="num">—</td><td class="num">13,078.3</td><td class="num">3,987.9</td><td class="num">8,426.3</td><td class="num" style="color:#f39b9b">+111.3%</td></tr><tr data-market="KOSPI"><td class="rank">04</td>
+<td><span class="sector">전기·전자</span> <b>삼성전자우</b><span class="ticker">005935</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">3,238.1</td><td class="num">6,000.7</td><td class="num">7,025.3</td><td class="num">3,644.7</td><td class="num">4,962.3</td><td class="num" style="color:#f39b9b">+36.2%</td></tr><tr data-market="KOSPI"><td class="rank">05</td>
+<td><span class="sector">전기·전자</span> <b>삼성전기</b><span class="ticker">009150</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">3,679.3</td><td class="num">7,201.5</td><td class="num">4,939.7</td><td class="num">2,581.0</td><td class="num">4,492.6</td><td class="num" style="color:#f39b9b">+74.1%</td></tr><tr data-market="KOSPI"><td class="rank">06</td>
+<td><span class="sector">기타금융</span> <b>SK스퀘어</b><span class="ticker">402340</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">3,678.5</td><td class="num">4,818.4</td><td class="num">2,971.0</td><td class="num">3,097.8</td><td class="num">4,488.1</td><td class="num" style="color:#f39b9b">+44.9%</td></tr><tr data-market="KOSPI"><td class="rank">07</td>
+<td><span class="sector">기타금융</span> <b>하나금융지주</b><span class="ticker">086790</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">882.4</td><td class="num">1,248.7</td><td class="num">1,242.1</td><td class="num">893.8</td><td class="num">2,984.3</td><td class="num" style="color:#f39b9b">+233.9%</td></tr><tr data-market="KOSPI"><td class="rank">08</td>
+<td><span class="sector">기타금융</span> <b>KB금융</b><span class="ticker">105560</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,041.1</td><td class="num">1,568.9</td><td class="num">1,457.8</td><td class="num">936.6</td><td class="num">2,448.5</td><td class="num" style="color:#f39b9b">+161.4%</td></tr><tr data-market="KOSPI"><td class="rank">09</td>
+<td><span class="sector">전기·전자</span> <b>삼성SDI</b><span class="ticker">006400</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">2,082.8</td><td class="num">4,490.9</td><td class="num">1,535.7</td><td class="num">2,617.7</td><td class="num">2,298.8</td><td class="num" style="color:#91bdf0">-12.2%</td></tr><tr data-market="KOSDAQ"><td class="rank">10</td>
+<td><span class="sector">IT 서비스</span> <b>안랩</b><span class="ticker">053800</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">815.9</td><td class="num">2,098.2</td><td class="num">1,216.6</td><td class="num">3,062.4</td><td class="num">2,195.2</td><td class="num" style="color:#91bdf0">-28.3%</td></tr><tr data-market="KOSPI"><td class="rank">11</td>
+<td><span class="sector">기타금융</span> <b>신한지주</b><span class="ticker">055550</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,072.4</td><td class="num">1,569.0</td><td class="num">1,326.6</td><td class="num">1,140.0</td><td class="num">1,827.1</td><td class="num" style="color:#f39b9b">+60.3%</td></tr><tr data-market="KOSDAQ"><td class="rank">12</td>
+<td><span class="sector">일반서비스</span> <b>매드업</b><span class="ticker">0039P0</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">711.5</td><td class="num">991.8</td><td class="num">266.4</td><td class="num">260.4</td><td class="num">1,668.7</td><td class="num" style="color:#f39b9b">+540.8%</td></tr><tr data-market="KOSPI"><td class="rank">13</td>
+<td><span class="sector">운송장비·부품</span> <b>현대모비스</b><span class="ticker">012330</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">2,713.0</td><td class="num">2,280.9</td><td class="num">2,226.8</td><td class="num">1,401.5</td><td class="num">1,668.2</td><td class="num" style="color:#f39b9b">+19.0%</td></tr><tr data-market="KOSDAQ"><td class="rank">14</td>
+<td><span class="sector">기계·장비</span> <b>레인보우로보틱스</b><span class="ticker">277810</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">882.1</td><td class="num">1,971.1</td><td class="num">1,191.0</td><td class="num">984.2</td><td class="num">1,635.8</td><td class="num" style="color:#f39b9b">+66.2%</td></tr><tr data-market="KOSPI"><td class="rank">15</td>
+<td><span class="sector">제약</span> <b>셀트리온</b><span class="ticker">068270</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">722.0</td><td class="num">1,162.1</td><td class="num">894.3</td><td class="num">1,281.9</td><td class="num">1,580.8</td><td class="num" style="color:#f39b9b">+23.3%</td></tr><tr data-market="KOSPI"><td class="rank">16</td>
+<td><span class="sector">IT 서비스</span> <b>삼성에스디에스</b><span class="ticker">018260</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,743.7</td><td class="num">2,838.9</td><td class="num">1,766.5</td><td class="num">1,187.5</td><td class="num">1,570.4</td><td class="num" style="color:#f39b9b">+32.2%</td></tr><tr data-market="KOSPI"><td class="rank">17</td>
+<td><span class="sector">IT 서비스</span> <b>NAVER</b><span class="ticker">035420</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">661.2</td><td class="num">1,285.1</td><td class="num">1,156.9</td><td class="num">892.7</td><td class="num">1,544.0</td><td class="num" style="color:#f39b9b">+73.0%</td></tr><tr data-market="KOSPI"><td class="rank">18</td>
+<td><span class="sector">보험</span> <b>삼성화재</b><span class="ticker">000810</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">596.7</td><td class="num">877.5</td><td class="num">730.5</td><td class="num">689.7</td><td class="num">1,535.8</td><td class="num" style="color:#f39b9b">+122.7%</td></tr><tr data-market="KOSPI"><td class="rank">19</td>
+<td><span class="sector">기타금융</span> <b>우리금융지주</b><span class="ticker">316140</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">689.5</td><td class="num">1,133.0</td><td class="num">777.9</td><td class="num">711.3</td><td class="num">1,414.6</td><td class="num" style="color:#f39b9b">+98.9%</td></tr><tr data-market="KOSDAQ"><td class="rank">20</td>
+<td><span class="sector">화학</span> <b>원익홀딩스</b><span class="ticker">030530</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">1,225.4</td><td class="num">1,736.7</td><td class="num">925.5</td><td class="num">469.0</td><td class="num">1,316.7</td><td class="num" style="color:#f39b9b">+180.7%</td></tr><tr data-market="KOSPI"><td class="rank">21</td>
+<td><span class="sector">IT 서비스</span> <b>LG씨엔에스</b><span class="ticker">064400</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">2,457.9</td><td class="num">2,797.3</td><td class="num">1,521.4</td><td class="num">1,343.7</td><td class="num">1,313.0</td><td class="num" style="color:#91bdf0">-2.3%</td></tr><tr data-market="KOSDAQ"><td class="rank">22</td>
+<td><span class="sector">운송장비·부품</span> <b>삼현</b><span class="ticker">437730</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">1,106.7</td><td class="num">3,753.0</td><td class="num">1,371.2</td><td class="num">928.3</td><td class="num">1,266.3</td><td class="num" style="color:#f39b9b">+36.4%</td></tr><tr data-market="KOSDAQ"><td class="rank">23</td>
+<td><span class="sector">IT 서비스</span> <b>코나아이</b><span class="ticker">052400</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">82.2</td><td class="num">154.5</td><td class="num">60.1</td><td class="num">240.0</td><td class="num">1,257.1</td><td class="num" style="color:#f39b9b">+423.9%</td></tr><tr data-market="KOSDAQ"><td class="rank">24</td>
+<td><span class="sector">기계·장비</span> <b>주성엔지니어링</b><span class="ticker">036930</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">1,058.6</td><td class="num">1,984.1</td><td class="num">1,789.5</td><td class="num">1,059.3</td><td class="num">1,230.1</td><td class="num" style="color:#f39b9b">+16.1%</td></tr><tr data-market="KOSDAQ"><td class="rank">25</td>
+<td><span class="sector">전기·전자</span> <b>에스피지</b><span class="ticker">058610</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">606.5</td><td class="num">1,429.2</td><td class="num">1,009.6</td><td class="num">465.2</td><td class="num">1,182.8</td><td class="num" style="color:#f39b9b">+154.3%</td></tr><tr data-market="KOSPI"><td class="rank">26</td>
+<td><span class="sector">기타금융</span> <b>SK</b><span class="ticker">034730</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">985.8</td><td class="num">1,158.3</td><td class="num">913.9</td><td class="num">701.1</td><td class="num">1,127.6</td><td class="num" style="color:#f39b9b">+60.8%</td></tr><tr data-market="KOSPI"><td class="rank">27</td>
+<td><span class="sector">운송·창고</span> <b>대한항공</b><span class="ticker">003490</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">334.6</td><td class="num">707.1</td><td class="num">817.3</td><td class="num">1,828.2</td><td class="num">1,122.5</td><td class="num" style="color:#91bdf0">-38.6%</td></tr><tr data-market="KOSPI"><td class="rank">28</td>
+<td><span class="sector">운송장비·부품</span> <b>현대차</b><span class="ticker">005380</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,585.8</td><td class="num">1,460.4</td><td class="num">1,646.8</td><td class="num">815.8</td><td class="num">1,118.5</td><td class="num" style="color:#f39b9b">+37.1%</td></tr><tr data-market="KOSPI"><td class="rank">29</td>
+<td><span class="sector">화학</span> <b>S-Oil</b><span class="ticker">010950</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">195.3</td><td class="num">299.3</td><td class="num">195.6</td><td class="num">307.0</td><td class="num">1,118.2</td><td class="num" style="color:#f39b9b">+264.2%</td></tr><tr data-market="KOSPI"><td class="rank">30</td>
+<td><span class="sector">제약</span> <b>삼성바이오로직스</b><span class="ticker">207940</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">984.0</td><td class="num">1,382.4</td><td class="num">752.1</td><td class="num">890.9</td><td class="num">1,115.1</td><td class="num" style="color:#f39b9b">+25.2%</td></tr><tr data-market="KOSPI"><td class="rank">31</td>
+<td><span class="sector">보험</span> <b>DB손해보험</b><span class="ticker">005830</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">244.4</td><td class="num">700.1</td><td class="num">703.9</td><td class="num">376.4</td><td class="num">1,094.4</td><td class="num" style="color:#f39b9b">+190.8%</td></tr><tr data-market="KOSPI"><td class="rank">32</td>
+<td><span class="sector">전기·전자</span> <b>LG에너지솔루션</b><span class="ticker">373220</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,098.0</td><td class="num">1,119.1</td><td class="num">839.2</td><td class="num">1,012.2</td><td class="num">1,093.7</td><td class="num" style="color:#f39b9b">+8.1%</td></tr><tr data-market="KOSDAQ"><td class="rank">33</td>
+<td><span class="sector">IT 서비스</span> <b>빅웨이브로보틱스</b><span class="ticker">0035S0</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">2,326.0</td><td class="num">972.6</td><td class="num">2,318.7</td><td class="num">1,000.0</td><td class="num">1,079.1</td><td class="num" style="color:#f39b9b">+7.9%</td></tr><tr data-market="KOSPI"><td class="rank">34</td>
+<td><span class="sector">기타금융</span> <b>HD한국조선해양</b><span class="ticker">009540</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">291.5</td><td class="num">617.3</td><td class="num">506.9</td><td class="num">499.5</td><td class="num">1,077.2</td><td class="num" style="color:#f39b9b">+115.7%</td></tr><tr data-market="KOSPI"><td class="rank">35</td>
+<td><span class="sector">전기·전자</span> <b>HD현대일렉트릭</b><span class="ticker">267260</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,078.0</td><td class="num">1,198.5</td><td class="num">1,834.3</td><td class="num">670.4</td><td class="num">1,058.7</td><td class="num" style="color:#f39b9b">+57.9%</td></tr><tr data-market="KOSPI"><td class="rank">36</td>
+<td><span class="sector">기계·장비</span> <b>두산에너빌리티</b><span class="ticker">034020</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">749.7</td><td class="num">1,052.7</td><td class="num">907.4</td><td class="num">621.3</td><td class="num">1,046.3</td><td class="num" style="color:#f39b9b">+68.4%</td></tr><tr data-market="KOSPI"><td class="rank">37</td>
+<td><span class="sector">유통</span> <b>삼성물산</b><span class="ticker">028260</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">738.6</td><td class="num">1,013.1</td><td class="num">755.3</td><td class="num">672.7</td><td class="num">996.1</td><td class="num" style="color:#f39b9b">+48.1%</td></tr><tr data-market="KOSPI"><td class="rank">38</td>
+<td><span class="sector">운송장비·부품</span> <b>기아</b><span class="ticker">000270</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">1,078.6</td><td class="num">826.9</td><td class="num">596.1</td><td class="num">461.0</td><td class="num">965.9</td><td class="num" style="color:#f39b9b">+109.5%</td></tr><tr data-market="KOSDAQ"><td class="rank">39</td>
+<td><span class="sector">IT 서비스</span> <b>인텔리빅스</b><span class="ticker">420610</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">15.7</td><td class="num">18.0</td><td class="num">239.8</td><td class="num">407.1</td><td class="num">962.7</td><td class="num" style="color:#f39b9b">+136.5%</td></tr><tr data-market="KOSDAQ"><td class="rank">40</td>
+<td><span class="sector">기계·장비</span> <b>에이엘로봇</b><span class="ticker">471800</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">4,225.3</td><td class="num">734.0</td><td class="num">469.7</td><td class="num">328.3</td><td class="num">947.6</td><td class="num" style="color:#f39b9b">+188.6%</td></tr></tbody></table><p id="turnover-no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="downloads"><a href="turnover40-2026-12-15.csv" download>거래대금 TOP 40 CSV ↓</a></div></section>
+<section id="limit-up" class="panel jump-target" tabindex="-1" style="margin-top:28px" aria-label="상한가 마감 종목">
+<div class="toolbar"><h2>상한가 마감 종목 <span class="muted">(7개)</span></h2><select id="limit-up-market" aria-label="상한가 마감 종목 시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select><input id="limit-up-search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="상한가 마감 종목 검색"></div>
+<p class="muted" style="padding:0 24px;font-size:13px">2026-12-15 기준 · 종가가 일반 가격제한폭(30%) 상한가에 도달한 종목 · 호가단위 반영 · 거래대금순. 장중 도달 후 하락한 종목과 신규상장 첫날은 제외합니다.</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th class="num">등락률</th><th class="num">거래량 · 주</th><th class="num">거래대금 · 억원</th></tr></thead><tbody id="limit-up-rows"><tr data-market="KOSDAQ"><td class="rank">01</td>
+<td><span class="sector">통신</span> <b>더즌</b><span class="ticker">462860</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+29.91%</td><td class="num">15,740,374</td><td class="num">424.1</td></tr><tr data-market="KOSDAQ"><td class="rank">02</td>
+<td><span class="sector">IT 서비스</span> <b>웹케시</b><span class="ticker">053580</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+29.95%</td><td class="num">2,511,765</td><td class="num">203.7</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
+<td><span class="sector">IT 서비스</span> <b>네오사피엔스</b><span class="ticker">0161M0</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+29.90%</td><td class="num">475,267</td><td class="num">29.5</td></tr><tr data-market="KOSPI"><td class="rank">04</td>
+<td><span class="sector">기타금융</span> <b>크라운해태홀딩스우</b><span class="ticker">005745</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">+29.84%</td><td class="num">81,375</td><td class="num">5.1</td></tr><tr data-market="KOSDAQ"><td class="rank">05</td>
+<td><span class="sector">오락·문화</span> <b>아이오케이이엔엠</b><span class="ticker">078860</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+29.83%</td><td class="num">94,248</td><td class="num">4.8</td></tr><tr data-market="KOSPI"><td class="rank">06</td>
+<td><span class="sector">종이·목재</span> <b>깨끗한나라우</b><span class="ticker">004545</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">+29.89%</td><td class="num">71,811</td><td class="num">4.4</td></tr><tr data-market="KOSPI"><td class="rank">07</td>
+<td><span class="sector">일반서비스</span> <b>유수홀딩스</b><span class="ticker">000700</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">+29.91%</td><td class="num">38,695</td><td class="num">4.1</td></tr></tbody></table><p id="limit-up-no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="downloads"><a href="limit-up-2026-12-15.csv" download>목록 CSV ↓</a></div></section><section id="volume10m" class="panel jump-target" tabindex="-1" style="margin-top:28px" aria-label="거래량 1,000만 주 이상">
+<div class="toolbar"><h2>거래량 1,000만 주 이상 <span class="muted">(7개)</span></h2><select id="volume10m-market" aria-label="거래량 1,000만 주 이상 시장 선택"><option value="">전체 시장</option><option>KOSPI</option><option>KOSDAQ</option></select><input id="volume10m-search" type="search" placeholder="종목명 · 코드 · 업종 검색" aria-label="거래량 1,000만 주 이상 검색"></div>
+<p class="muted" style="padding:0 24px;font-size:13px">2026-12-15 기준 · 당일 거래량 10,000,000주 이상인 모든 종목 · 거래량순. RS 조건을 적용하지 않습니다.</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>업종 · 종목</th><th>시장</th><th class="num">등락률</th><th class="num">거래량 · 주</th><th class="num">거래대금 · 억원</th></tr></thead><tbody id="volume10m-rows"><tr data-market="KOSPI"><td class="rank">01</td>
+<td><span class="sector">전기·전자</span> <b>삼성전자</b><span class="ticker">005930</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">-1.54%</td><td class="num">20,647,655</td><td class="num">35,502.3</td></tr><tr data-market="KOSDAQ"><td class="rank">02</td>
+<td><span class="sector">통신</span> <b>더즌</b><span class="ticker">462860</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+29.91%</td><td class="num">15,740,374</td><td class="num">424.1</td></tr><tr data-market="KOSDAQ"><td class="rank">03</td>
+<td><span class="sector">금융</span> <b>아주IB투자</b><span class="ticker">027360</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+4.85%</td><td class="num">14,844,379</td><td class="num">609.8</td></tr><tr data-market="KOSDAQ"><td class="rank">04</td>
+<td><span class="sector">일반서비스</span> <b>매드업</b><span class="ticker">0039P0</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+20.19%</td><td class="num">11,373,417</td><td class="num">1,668.7</td></tr><tr data-market="KOSDAQ"><td class="rank">05</td>
+<td><span class="sector">IT 서비스</span> <b>엔키화이트햇</b><span class="ticker">0091L0</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">-2.20%</td><td class="num">11,066,423</td><td class="num">8,426.3</td></tr><tr data-market="KOSDAQ"><td class="rank">06</td>
+<td><span class="sector">운송장비·부품</span> <b>하나에어로</b><span class="ticker">271160</span></td>
+<td><span class="market">KOSDAQ</span></td><td class="num">+8.80%</td><td class="num">10,753,898</td><td class="num">788.7</td></tr><tr data-market="KOSPI"><td class="rank">07</td>
+<td><span class="sector">종이·목재</span> <b>깨끗한나라</b><span class="ticker">004540</span></td>
+<td><span class="market">KOSPI</span></td><td class="num">+14.28%</td><td class="num">10,344,175</td><td class="num">185.1</td></tr></tbody></table><p id="volume10m-no-match" class="empty hidden">검색 조건에 맞는 종목이 없습니다.</p></div><div class="downloads"><a href="volume10m-2026-12-15.csv" download>목록 CSV ↓</a></div></section>
 <section class="notes"><div><h3>어떤 종목이 표시되나요?</h3><p>20일 평균 거래대금 ≥ 50억원 · 당일 ≥ 100억원<br>RS20 ≥ 90 · RS5 ≥ 90</p><p>종목명 앞의 업종은 해당 기준일의 KRX 분류이며, 확인되지 않은 업종은 미분류로 표시합니다. 전체 유효 종목의 수익률 백분위를 계산한 뒤 필터를 적용합니다. 평균 거래대금에는 기준일이 포함됩니다. 동점은 평균 순위로 계산합니다.</p></div><div><h3>RS Score 계산</h3><div class="formula">RS1 × 10% + RS5 × 30% + RS20 × 40% + RS60 × 20%</div><p>RS1·5·20·60은 각 기간 수정종가 수익률의 백분위입니다. 신규 상장 등 61거래일 데이터가 부족한 종목은 제외합니다. 휴장일에는 직전 결과를 유지하며 수집 실패 시 기존 페이지를 보존합니다.</p></div></section>
 <footer><span>데이터: pykrx (KRX / Naver) · 학습용 스크리너 · 투자 권유가 아닙니다.</span><a href="https://github.com/jaehochoidev-star/rs_indicator/actions">수집·배포 상태 ↗</a></footer></main>
 <script>
