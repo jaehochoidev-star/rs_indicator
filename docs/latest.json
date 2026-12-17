@@ -1,17 +1,17 @@
 {
   "turnover_displayed": 40,
   "turnover_sessions": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "status": "success",
   "provider": "PykrxProvider",
-  "requested_date": "2026-12-16",
-  "as_of": "2026-12-16",
-  "generated_at": "2026-12-17T06:01:21.639831+09:00",
+  "requested_date": "2026-12-17",
+  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T02:55:09.103369+09:00",
   "settings": {
     "weights": [
       10,
@@ -29,16 +29,16 @@
     "universe": 2771,
     "eligible": 2738,
     "excluded_short_or_invalid_history": 33,
-    "matched": 36,
-    "displayed": 36
+    "matched": 34,
+    "displayed": 34
   },
   "percentile": "average rank / eligible combined universe size * 100",
   "price_basis": "adjusted closes",
   "turnover_currency": "KRW",
   "average_includes_as_of": true,
   "activity": {
-    "limit_up": 7,
-    "volume10m": 10,
+    "limit_up": 6,
+    "volume10m": 8,
     "volume_threshold": 10000000,
     "limit_up_rule": "ordinary 30% closing limit, listing-day exclusions",
     "listing_day_excluded": 0
