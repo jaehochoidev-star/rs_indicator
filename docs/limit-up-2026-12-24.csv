@@ -1,0 +1,3 @@
+﻿ticker,name,base_price,close,volume,turnover_today,change_pct,market,sector,is_new_listing,upper_limit,limit_up
+123840,뉴온,1611,2090,1318058,2556138142,29.72999954,KOSDAQ,음식료·담배,False,2090,True
+900100,파이온엑스,870,1131,268988,298368082,30.00000000,KOSDAQ,유통,False,1131,True
