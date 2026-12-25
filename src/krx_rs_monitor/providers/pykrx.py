@@ -42,6 +42,24 @@ class PykrxProvider:
         self.progress = progress
         self.stock = stock_api
         self.skip_nontrading = skip_nontrading
+        self.auth_warning_count = 0
+
+    @contextmanager
+    def _capture_provider_output(self):
+        # pykrx prints account IDs and auth errors in plain text. Keep those
+        # private and expose only an aggregate, without changing auth behavior.
+        captured = io.StringIO()
+        try:
+            with redirect_stdout(captured):
+                yield
+        finally:
+            warnings = sum(1 for line in captured.getvalue().splitlines()
+                           if any(marker in line for marker in (
+                               "KRX 로그인 실패", "KRX 세션 갱신 실패", "KRX 비밀번호 변경")))
+            if warnings and not self.auth_warning_count:
+                self.progress("WARNING: KRX authentication not confirmed; only validated provider responses are used.")
+            self.auth_warning_count += warnings
+
 
     def _frame(self, key, call, required):
         path = self.cache_dir / (key + ".json")
@@ -55,7 +73,8 @@ class PykrxProvider:
         for attempt in range(3):
             try:
                 time.sleep(self.delay)
-                frame = call()
+                with self._capture_provider_output():
+                    frame = call()
                 self._validate(frame, required)
                 path.parent.mkdir(parents=True, exist_ok=True)
                 temporary = path.with_suffix(".tmp")
@@ -84,7 +103,7 @@ class PykrxProvider:
         with request_timeout(self.timeout):
             if self.stock is None:
                 # pykrx logs the login ID while importing. Keep it out of logs.
-                with redirect_stdout(io.StringIO()):
+                with self._capture_provider_output():
                     from pykrx import stock
                 self.stock = stock
             return self._collect(requested)
@@ -94,7 +113,7 @@ class PykrxProvider:
         labels = {}
         with request_timeout(self.timeout):
             if self.stock is None:
-                with redirect_stdout(io.StringIO()):
+                with self._capture_provider_output():
                     from pykrx import stock
                 self.stock = stock
             anchor = as_of.strftime("%Y%m%d")

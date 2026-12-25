@@ -46,6 +46,7 @@ def run(provider: MarketDataProvider, requested: date, config: ScreenConfig, out
         "percentile": "average rank / eligible combined universe size * 100",
         "price_basis": "adjusted closes", "turnover_currency": "KRW",
         "average_includes_as_of": True,
+        "provider_auth_warnings": int(getattr(provider, "auth_warning_count", 0)),
     }
     path = output / f"run-{stamp}.json"
     temporary = path.with_suffix(".tmp")

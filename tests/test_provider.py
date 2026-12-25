@@ -100,3 +100,18 @@ def test_scheduled_holiday_skips_before_stock_collection(tmp_path, monkeypatch):
     provider = PykrxProvider(tmp_path, stock_api=CalendarOnly(), skip_nontrading=True)
     with pytest.raises(NoTradingSession):
         provider.collect(pd.Timestamp("2026-03-29").date())
+
+def test_auth_warning_is_counted_without_leaking_provider_output(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr("krx_rs_monitor.providers.pykrx.time.sleep", lambda _:None)
+    provider=PykrxProvider(tmp_path)
+    def fetch():
+        print("로그인 ID: private-example")
+        print("KRX 로그인 실패: 자격 증명을 확인하세요.")
+        return pd.DataFrame({"종가":[1.0]})
+    provider._frame("warning-test",fetch,["종가"])
+    assert provider.auth_warning_count==1
+    output=capsys.readouterr().out
+    assert "private-example" not in output
+    assert "authentication not confirmed" in output
+    provider._frame("warning-test",fetch,["종가"])
+    assert provider.auth_warning_count==1

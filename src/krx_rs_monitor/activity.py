@@ -108,6 +108,7 @@ def build(output, provider=None):
         temporary = target.with_suffix('.tmp')
         frame.to_csv(temporary, index=False, encoding='utf-8-sig', float_format='%.8f')
         temporary.replace(target)
+    meta['provider_auth_warnings'] = int(meta.get('provider_auth_warnings', 0)) + int(getattr(provider, 'auth_warning_count', 0))
     meta['activity'] = {'limit_up': len(limits), 'volume10m': len(active),
                         'volume_threshold': 10_000_000,
                         'limit_up_rule': 'ordinary 30% closing limit, listing-day exclusions',
