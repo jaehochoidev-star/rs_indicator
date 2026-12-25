@@ -1,9 +1,11 @@
 name: RS Monitor & GitHub Pages
 
 on:
-  schedule:
-    - cron: '0 11 * * 1-5' # 20:00 Asia/Seoul, weekdays (UTC+9, no DST)
-    - cron: '17 11 * * 1-5' # Backup at 20:17; skip an already-published session
+  # Temporarily paused (2026-12-26 KST): awaiting an authorized replacement market-data provider.
+  # Restore these schedules only after the replacement has been validated:
+  # schedule:
+  #   - cron: '0 11 * * 1-5' # 20:00 Asia/Seoul, weekdays (UTC+9, no DST)
+  #   - cron: '17 11 * * 1-5' # Backup at 20:17; skip an already-published session
   workflow_dispatch:
     inputs:
       date:
@@ -14,14 +16,15 @@ on:
         description: 'Optional legacy cache date to resume a failed collection (YYYY-MM-DD)'
         required: false
         type: string
-  push:
-    branches: [main]
-    paths:
-      - 'docs/**'
-      - 'src/**'
-      - 'tests/**'
-      - 'pyproject.toml'
-      - '.github/workflows/monitor.yml'
+  # Automatic push runs are paused too; keep existing deployed Pages unchanged.
+  # push:
+  #   branches: [main]
+  #   paths:
+  #     - 'docs/**'
+  #     - 'src/**'
+  #     - 'tests/**'
+  #     - 'pyproject.toml'
+  #     - '.github/workflows/monitor.yml'
 
 permissions:
   contents: read
@@ -32,6 +35,8 @@ concurrency:
 
 jobs:
   build:
+    # Prevent accidental manual collection during the temporary pause.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions:
